@@ -1,4 +1,4 @@
 date=2026-11-28
-seq=9
-ts=1795891109
-scope=inventory
+seq=10
+ts=1795891117
+scope=expiry-check
