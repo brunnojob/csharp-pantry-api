@@ -1,4 +1,4 @@
 date=2026-12-04
-seq=5
-ts=1796353353
-scope=rest-endpoints
+seq=6
+ts=1796353354
+scope=expiry-check
